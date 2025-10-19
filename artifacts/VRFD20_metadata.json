@@ -1,0 +1,184 @@
+{
+	"compiler": {
+		"version": "0.8.30+commit.73712a01"
+	},
+	"language": "Solidity",
+	"output": {
+		"abi": [
+			{
+				"inputs": [
+					{
+						"internalType": "uint64",
+						"name": "subscriptionId",
+						"type": "uint64"
+					}
+				],
+				"stateMutability": "nonpayable",
+				"type": "constructor"
+			},
+			{
+				"inputs": [
+					{
+						"internalType": "address",
+						"name": "have",
+						"type": "address"
+					},
+					{
+						"internalType": "address",
+						"name": "want",
+						"type": "address"
+					}
+				],
+				"name": "OnlyCoordinatorCanFulfill",
+				"type": "error"
+			},
+			{
+				"anonymous": false,
+				"inputs": [
+					{
+						"indexed": true,
+						"internalType": "uint256",
+						"name": "requestId",
+						"type": "uint256"
+					},
+					{
+						"indexed": true,
+						"internalType": "address",
+						"name": "roller",
+						"type": "address"
+					}
+				],
+				"name": "DiceRolled",
+				"type": "event"
+			},
+			{
+				"inputs": [],
+				"name": "getRollResult",
+				"outputs": [
+					{
+						"internalType": "uint256",
+						"name": "",
+						"type": "uint256"
+					}
+				],
+				"stateMutability": "view",
+				"type": "function"
+			},
+			{
+				"inputs": [
+					{
+						"internalType": "uint256",
+						"name": "requestId",
+						"type": "uint256"
+					},
+					{
+						"internalType": "uint256[]",
+						"name": "randomWords",
+						"type": "uint256[]"
+					}
+				],
+				"name": "rawFulfillRandomWords",
+				"outputs": [],
+				"stateMutability": "nonpayable",
+				"type": "function"
+			},
+			{
+				"inputs": [],
+				"name": "rollDice",
+				"outputs": [
+					{
+						"internalType": "uint256",
+						"name": "requestId",
+						"type": "uint256"
+					}
+				],
+				"stateMutability": "nonpayable",
+				"type": "function"
+			},
+			{
+				"inputs": [
+					{
+						"internalType": "uint256",
+						"name": "",
+						"type": "uint256"
+					}
+				],
+				"name": "s_randomWords",
+				"outputs": [
+					{
+						"internalType": "uint256",
+						"name": "",
+						"type": "uint256"
+					}
+				],
+				"stateMutability": "view",
+				"type": "function"
+			},
+			{
+				"inputs": [],
+				"name": "s_requestId",
+				"outputs": [
+					{
+						"internalType": "uint256",
+						"name": "",
+						"type": "uint256"
+					}
+				],
+				"stateMutability": "view",
+				"type": "function"
+			}
+		],
+		"devdoc": {
+			"kind": "dev",
+			"methods": {},
+			"version": 1
+		},
+		"userdoc": {
+			"kind": "user",
+			"methods": {},
+			"version": 1
+		}
+	},
+	"settings": {
+		"compilationTarget": {
+			"DemoVRF.sol": "VRFD20"
+		},
+		"evmVersion": "prague",
+		"libraries": {},
+		"metadata": {
+			"bytecodeHash": "ipfs"
+		},
+		"optimizer": {
+			"enabled": false,
+			"runs": 200
+		},
+		"remappings": []
+	},
+	"sources": {
+		"@chainlink/contracts/src/v0.8/vrf/VRFConsumerBaseV2.sol": {
+			"keccak256": "0x377514238c3fd6e6f9acdce8b537aa8c189c3164edc1027a3d25044ab24d7b4f",
+			"license": "MIT",
+			"urls": [
+				"bzz-raw://aa53c22172f7771bf943902686d43746abd29978ffcc404003258806398aacb4",
+				"dweb:/ipfs/QmZhN4qDnX55Mz1Gj8ggT7QUdeHsZBWFaVEZW3pQieqFhw"
+			]
+		},
+		"@chainlink/contracts/src/v0.8/vrf/interfaces/VRFCoordinatorV2Interface.sol": {
+			"keccak256": "0x3a9d0881113d8858b8f05bf97ca13c4f78220057d3c75ae0a1d778be83b0a95b",
+			"license": "MIT",
+			"urls": [
+				"bzz-raw://8739322f8ab44f256b99ff6352bc70ebd3f72e62998331a4c62d3a6294434bd7",
+				"dweb:/ipfs/QmPqvN14JgpjHajaiJrNN2mQXAr7nDo1NAn6kYsJGena3v"
+			]
+		},
+		"DemoVRF.sol": {
+			"keccak256": "0x08931d9b8cbd235176d057940c4cfba391ad240f5178a562346c7adf0e26d46d",
+			"license": "MIT",
+			"urls": [
+				"bzz-raw://65b49b8d1cd90bfb7b0178a76a4298ef5eaa9fe4ba6a604233cd5af7fa7d848f",
+				"dweb:/ipfs/QmTZbTrnqv6xrXbhvkoW3z64989AUFfvzwnMA7YorfacUT"
+			]
+		}
+	},
+	"version": 1
+}

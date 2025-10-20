@@ -1,6 +1,6 @@
 {
 	"compiler": {
-		"version": "0.8.30+commit.73712a01"
+		"version": "0.8.31-pre.1+commit.b59566f6"
 	},
 	"language": "Solidity",
 	"output": {
@@ -9,6 +9,19 @@
 				"inputs": [],
 				"stateMutability": "nonpayable",
 				"type": "constructor"
+			},
+			{
+				"inputs": [],
+				"name": "STALE_PRICE_THRESHOLD",
+				"outputs": [
+					{
+						"internalType": "uint256",
+						"name": "",
+						"type": "uint256"
+					}
+				],
+				"stateMutability": "view",
+				"type": "function"
 			},
 			{
 				"inputs": [],
@@ -32,9 +45,6 @@
 		"userdoc": {
 			"kind": "user",
 			"methods": {
-				"constructor": {
-					"notice": "Network: Sepolia Aggregator: ETH/USD Address: 0x694AA1769357215DE4FAC081bf1f309aDC325306"
-				},
 				"getLatestPrice()": {
 					"notice": "Returns the latest price"
 				}
@@ -67,11 +77,10 @@
 			]
 		},
 		"DemoDataFeeds.sol": {
-			"keccak256": "0x70aac191e864747b32f87e6b7def415492ac50b3fa5715afb6c3a05efb51e5a4",
-			"license": "MIT",
+			"keccak256": "0x8bcd452c3bb7fcad3837664820ba290ff697a5468ceab2f1f6c3a22f795738d8",
 			"urls": [
-				"bzz-raw://32907bf35f8fdc89114b2b3f5b67d275cd6f50799d32791740fc8286238813ef",
-				"dweb:/ipfs/Qmd53jchZkAibjfJG5ypLfUHSLhC1E15abAx7hVXiHgnx2"
+				"bzz-raw://aaec0edcb8d438cf6295ee06c9a6d168dbd696d18220c58862262de89000e2ea",
+				"dweb:/ipfs/Qmc1M7PSMqrhVirqSiKhY5vmmJXi4utdpDKz3TqnX3oAss"
 			]
 		}
 	},

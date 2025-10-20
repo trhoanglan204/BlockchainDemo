@@ -8,7 +8,7 @@ contract VRFD20 is VRFConsumerBaseV2 {
     VRFCoordinatorV2Interface COORDINATOR;
 
     // Your subscription ID.
-    uint64 s_subscriptionId;
+    uint64 s_subscriptionId = 1234; //for test, no need real
 
     // Sepolia
     // COORDINATOR = VRFCoordinatorV2Interface(0x8103B0A8A00be2DDC778e6e7eaa21791Cd364625);

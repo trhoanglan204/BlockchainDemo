@@ -1,6 +1,6 @@
 {
 	"compiler": {
-		"version": "0.8.30+commit.73712a01"
+		"version": "0.8.31-pre.1+commit.b59566f6"
 	},
 	"language": "Solidity",
 	"output": {
@@ -172,11 +172,11 @@
 			]
 		},
 		"DemoVRF.sol": {
-			"keccak256": "0x08931d9b8cbd235176d057940c4cfba391ad240f5178a562346c7adf0e26d46d",
+			"keccak256": "0x6a569075d096208eeb99203207e8c2cdffb32d56c9df627e60d89d99902d58fe",
 			"license": "MIT",
 			"urls": [
-				"bzz-raw://65b49b8d1cd90bfb7b0178a76a4298ef5eaa9fe4ba6a604233cd5af7fa7d848f",
-				"dweb:/ipfs/QmTZbTrnqv6xrXbhvkoW3z64989AUFfvzwnMA7YorfacUT"
+				"bzz-raw://fe4f4a5c70a3414c048e7b78865a929b5764d78dfa41afb5eb9031f7db8f9091",
+				"dweb:/ipfs/QmQ2mHJji2rCE5NuEJmxf2yBoTm19LY8h68PqBUtZRFEq2"
 			]
 		}
 	},
